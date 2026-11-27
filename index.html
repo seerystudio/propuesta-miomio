@@ -1051,6 +1051,9 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
 #doc .logos__caja img{display:block;width:auto;height:auto;max-width:62%;max-height:64%}
 #doc .logos figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 0 0}
 @media (max-width:640px){#doc .logos{grid-template-columns:minmax(0,1fr)}}
+
+/* §13 Presupuesto: el monto va como cifra grande */
+#doc .precio .precio__n{margin:16px 0 10px;font-family:var(--tit);font-weight:600;font-size:var(--r-cifra);letter-spacing:-.05em;line-height:.9;color:var(--hueso)}
 </style>
 </head>
 <body>
@@ -1061,7 +1064,7 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
     <span class="barra__doc">Propuesta de contenido<span class="ancho"> · MIOMIO</span></span>
     <nav class="avance" id="avance" aria-label="Avance de lectura">
       <span class="grupo" data-rot="Diagnóstico"><i></i><i></i><i></i></span>
-      <span class="grupo" data-rot="El plan"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="grupo" data-rot="El plan"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
     </nav>
   </div>
 </header>
@@ -1103,7 +1106,7 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
     <div class="toc__cab">
       <span class="rot rot--nar">Contenido</span>
       <h2>Cómo está organizada</h2>
-      <p>Dos partes. La primera mira dónde está hoy MIOMIO; la segunda, qué se propone hacer y cómo se mide.</p>
+      <p>Dos partes. La primera mira dónde está hoy MIOMIO; la segunda, qué se propone hacer, cómo se mide y cuánto cuesta.</p>
     </div>
     <div class="toc__partes">
       <div class="toc__parte">
@@ -1128,6 +1131,7 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
           <li><a href="#s11"><span>10</span>Producción</a></li>
           <li><a href="#s12"><span>11</span>Medición</a></li>
           <li><a href="#s13"><span>12</span>Próximos pasos</a></li>
+          <li><a href="#s14"><span>13</span>Presupuesto</a></li>
         </ol>
       </div>
     </div>
@@ -1449,7 +1453,7 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
     <div class="env">
       <span class="rot rot--nar">Parte 2 · El plan · 04</span>
       <h2>A quién le hablamos</h2>
-      <p class="sec-cab__q">A quién se le habla, con qué videos, cómo llega la consulta y cómo se mide.</p>
+      <p class="sec-cab__q">A quién se le habla, con qué videos, cómo llega la consulta, cómo se mide y cuánto cuesta.</p>
     </div>
   </div>
   <div class="env">
@@ -1909,6 +1913,48 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
         <li><span><b>¿Qué número de WhatsApp atiende a los comercios?</b> Es el que va en el botón del perfil.</span></li>
         <li><span><b>¿Cuál de los dos logos queda?</b> El de la web o el sello de Instagram.</span></li>
         <li><span><b>¿Qué hay en Rosario?</b> Figura en la bio y en la web, junto a San Pedro: ¿depósito, local u oficina?</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="s14">
+  <div class="sec-cab">
+    <div class="env">
+      <span class="rot rot--nar">Parte 2 · El plan · 13</span>
+      <h2>Presupuesto</h2>
+    </div>
+  </div>
+  <div class="env">
+    <div class="intro">
+      <p class="intro__lead">Tres meses de trabajo. <em>$900.000.</em></p>
+      <p class="intro__txt">Es todo lo de esta propuesta, de la estrategia al reporte de cada mes. Se puede pagar junto o en tres pagos de $300.000, uno por mes.</p>
+    </div>
+
+    <div class="dos precio">
+      <div class="bloque">
+        <span class="rot">Un solo pago</span>
+        <p class="precio__n">$900.000</p>
+        <p>Los tres meses juntos.</p>
+      </div>
+      <div class="bloque">
+        <span class="rot rot--nar">En tres pagos</span>
+        <p class="precio__n">$300.000</p>
+        <p>Por mes, durante los tres meses.</p>
+      </div>
+    </div>
+
+    <div class="tablero">
+      <div class="tablero__cab">
+        <h3>Qué incluye</h3>
+        <span>Los tres meses.</span>
+      </div>
+      <ol class="nadie">
+        <li><span><b>La estrategia.</b> Esta propuesta, ajustada con sus respuestas.</span></li>
+        <li><span><b>El perfil de Instagram.</b> Nombre, bio, botón de WhatsApp y destacadas.</span></li>
+        <li><span><b>Un reel por semana.</b> Guion, grabación, edición y publicación. Una jornada de grabación por mes en San Pedro.</span></li>
+        <li><span><b>La respuesta automática de WhatsApp.</b> El catálogo y las tres preguntas para el que escribe.</span></li>
+        <li><span><b>Un reporte por mes.</b> Cuántas consultas llegaron, de dónde y cuántas son de comercios.</span></li>
       </ol>
     </div>
   </div>
