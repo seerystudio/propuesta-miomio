@@ -1041,6 +1041,16 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
   #doc .giro__lado,#doc .existe .bloque,#doc .dos .bloque{padding:24px 22px 28px}
   #doc .versus :is(.c-so,.c-nue){padding:12px 16px;margin-bottom:10px}
 }
+
+/* Los dos logos de MIOMIO, lado a lado (§01), cada uno sobre su fondo original */
+#doc .logos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0 28px}
+#doc .logos figure{margin:0}
+#doc .logos__caja{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9}
+#doc .logos__caja--web{background:#eb2c7c}
+#doc .logos__caja--sello{background:#fff}
+#doc .logos__caja img{display:block;width:auto;height:auto;max-width:62%;max-height:64%}
+#doc .logos figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 0 0}
+@media (max-width:640px){#doc .logos{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -1186,25 +1196,47 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
 
     <div class="tablero">
       <div class="tablero__cab">
-        <h3>Lo que corregiría de la web</h3>
+        <h3>La web no tiene nada de lo importante</h3>
         <span>Revisado el 27 de noviembre de 2026</span>
       </div>
       <ol class="nadie">
+        <li><span><b>No hay productos.</b> Ni una foto de artículo, ni las cuatro secciones, ni el catálogo para descargar.</span></li>
+        <li><span><b>No dice cómo se compra.</b> Ni pedido mínimo, ni formas de pago, ni envíos, ni a qué zonas llegan.</span></li>
+        <li><span><b>No muestra la fábrica.</b> Ni la planta, ni el depósito, ni a nadie del equipo. «Nosotros» vuelve al inicio y «Navegación» está vacía.</span></li>
+        <li><span><b>No hay un botón para escribir.</b> El único WhatsApp es un ícono chico en el pie.</span></li>
+      </ol>
+      <p class="conclu">Hoy la web es una pantalla con «Somos fabricantes mayoristas» y un pie. El comercio que entra no tiene qué ver ni cómo pedir.</p>
+    </div>
+
+    <div class="tablero">
+      <div class="tablero__cab">
+        <h3>Y lo que tiene, tiene errores</h3>
+      </div>
+      <ol class="nadie">
         <li><span><b>El mail de contacto es de otra empresa.</b> Dice info@purancalzados.com.</span></li>
-        <li><span><b>El botón de WhatsApp, también.</b> El mensaje que se escribe solo dice «Hola, me contacto a través del sitio web de Puran Calzados».</span></li>
+        <li><span><b>El ícono de WhatsApp, también.</b> El mensaje que se escribe solo dice «Hola, me contacto a través del sitio web de Puran Calzados».</span></li>
         <li><span><b>Los íconos de Instagram y Facebook no llevan a ningún lado.</b></span></li>
-        <li><span><b>Es una sola pantalla.</b> No muestra productos, ni el catálogo, ni cómo se compra. «Navegación» está vacía y el menú tiene un solo botón, «Nosotros», que vuelve al inicio.</span></li>
         <li><span><b>El pie dice «© 2026 Estudio Faraldo | Todos los derechos reservados».</b> Los derechos figuran a nombre del estudio que la hizo, no de MIOMIO.</span></li>
       </ol>
     </div>
 
     <div class="tablero">
       <div class="tablero__cab">
-        <h3>Una marca, dos logos</h3>
+        <h3>Los logos no coinciden</h3>
+      </div>
+      <div class="logos">
+        <figure>
+          <div class="logos__caja logos__caja--web"><img src="assets/logo-web-miomio.svg" alt="Logo de la web: miomio en letra redondeada blanca, con un corazón sobre la i" width="1294" height="384"></div>
+          <figcaption><span class="rot">En la web</span><span class="bq-nota">miomioplasticos.com</span></figcaption>
+        </figure>
+        <figure>
+          <div class="logos__caja logos__caja--sello"><img src="assets/logo-sello-miomio.png" alt="Logo de Instagram: sello rosa con «mío mío mío» y miomiomio.com" width="227" height="202"></div>
+          <figcaption><span class="rot">En Instagram</span><span class="bq-nota">Y en miomiomio.com</span></figcaption>
+        </figure>
       </div>
       <ol class="nadie">
-        <li><span><b>En la web:</b> «miomio» en letra redondeada, con un corazón sobre la i y la bajada «Herméticos y más…».</span></li>
-        <li><span><b>En Instagram y en miomiomio.com:</b> un sello rosa con «mío mío mío» y el dominio miomiomio.com adentro, que no es el de la web.</span></li>
+        <li><span><b>Otra letra, otro color y otro nombre.</b> En la web, «miomio» con un corazón sobre la i y la bajada «Herméticos y más…». En Instagram, un sello con «mío mío mío».</span></li>
+        <li><span><b>El sello lleva adentro miomiomio.com</b>, que no es el dominio de la web. Y miomiomio.com es una página de espera de 2023 que solo muestra ese logo.</span></li>
         <li><span><b>«Herméticos y más…» achica la marca.</b> El catálogo tiene cuatro secciones, y los herméticos son una parte de Cocina.</span></li>
         <li><span><b>El nombre aparece escrito de cuatro maneras:</b> MIOMIO, Mio Mio, MIO MIO y miomiomio. Y la contratapa del catálogo dice «www.miomioplaticos.com», sin la s.</span></li>
       </ol>
@@ -1220,7 +1252,7 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
         <li><span><b>El nombre dice «MIO MIO», separado.</b> La marca es MIOMIO, junto. Y ese campo es el que Instagram usa para las búsquedas: conviene «MIOMIO · Fábrica de plásticos».</span></li>
         <li><span><b>El corazón al lado de la marca</b>, en la bio y en los textos. Le habla a quien compra para su casa, no al comercio que compra por mayor.</span></li>
         <li><span><b>Siete emojis en seis líneas.</b> Tapan lo que dice la bio. Con uno alcanza: el que señala la acción.</span></li>
-        <li><span><b>El link va a miomiomio.com</b>, que muestra solo el logo. El que llega no tiene qué hacer ahí: tiene que llevar al WhatsApp.</span></li>
+        <li><span><b>El link va a miomiomio.com</b>, una página de espera de 2023 que solo muestra el logo. El que toca no tiene qué hacer ahí: tiene que llevar al WhatsApp.</span></li>
       </ol>
     </div>
 
